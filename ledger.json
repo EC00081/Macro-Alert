@@ -1,42 +1,42 @@
 {
   "ON_RRP": {
-    "value": 0.281,
-    "date": "2026-12-09"
+    "value": 2.645,
+    "date": "2026-12-10"
   },
   "SOFR": {
     "value": 3.91,
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   },
   "FED_RESERVES": {
-    "value": 2905422.0,
-    "date": "2026-12-02"
+    "value": 2992295.0,
+    "date": "2026-12-09"
   },
   "DISCOUNT_WINDOW": {
-    "value": 9266.0,
-    "date": "2026-12-02"
+    "value": 8679.0,
+    "date": "2026-12-09"
   },
   "CPI_INFLATION": {
-    "value": 337.476,
-    "date": "2026-10-01"
+    "value": 337.196,
+    "date": "2026-11-01"
   },
   "FED_FUNDS": {
     "value": 3.88,
     "date": "2026-11-01"
   },
   "MORTGAGE_30Y": {
-    "value": 7.21,
-    "date": "2026-12-03"
+    "value": 7.23,
+    "date": "2026-12-10"
   },
   "CRUDE_OIL_WTI": {
     "value": 84.21,
     "date": "2026-12-08"
   },
   "FED_ASSETS_TOTAL": {
-    "value": 6737773.0,
-    "date": "2026-12-02"
+    "value": 6743107.0,
+    "date": "2026-12-09"
   },
   "TGA_BALANCE": {
-    "value": 962700.0,
-    "date": "2026-12-02"
+    "value": 867519.0,
+    "date": "2026-12-09"
   }
 }
