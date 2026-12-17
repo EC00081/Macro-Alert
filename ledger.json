@@ -1,19 +1,19 @@
 {
   "ON_RRP": {
-    "value": 9.871,
-    "date": "2026-12-16"
+    "value": 19.502,
+    "date": "2026-12-17"
   },
   "SOFR": {
     "value": 4.18,
     "date": "2026-12-16"
   },
   "FED_RESERVES": {
-    "value": 2992295.0,
-    "date": "2026-12-09"
+    "value": 2995713.0,
+    "date": "2026-12-16"
   },
   "DISCOUNT_WINDOW": {
-    "value": 8679.0,
-    "date": "2026-12-09"
+    "value": 8746.0,
+    "date": "2026-12-16"
   },
   "CPI_INFLATION": {
     "value": 337.196,
@@ -32,11 +32,11 @@
     "date": "2026-12-15"
   },
   "FED_ASSETS_TOTAL": {
-    "value": 6743107.0,
-    "date": "2026-12-09"
+    "value": 6749679.0,
+    "date": "2026-12-16"
   },
   "TGA_BALANCE": {
-    "value": 867519.0,
-    "date": "2026-12-09"
+    "value": 849676.0,
+    "date": "2026-12-16"
   }
 }
