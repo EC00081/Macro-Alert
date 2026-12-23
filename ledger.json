@@ -1,11 +1,11 @@
 {
   "ON_RRP": {
-    "value": 0.262,
-    "date": "2026-12-22"
+    "value": 1.415,
+    "date": "2026-12-23"
   },
   "SOFR": {
     "value": 4.17,
-    "date": "2026-12-21"
+    "date": "2026-12-22"
   },
   "FED_RESERVES": {
     "value": 2995713.0,
@@ -28,8 +28,8 @@
     "date": "2026-12-17"
   },
   "CRUDE_OIL_WTI": {
-    "value": 77.73,
-    "date": "2026-12-15"
+    "value": 86.64,
+    "date": "2026-12-22"
   },
   "FED_ASSETS_TOTAL": {
     "value": 6749679.0,
